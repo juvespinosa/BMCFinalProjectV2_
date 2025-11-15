@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "735613835463",
+    "project_id": "bmcpart1",
+    "storage_bucket": "bmcpart1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:735613835463:android:7d0ad343dfda2dab1a86e2",
+        "android_client_info": {
+          "package_name": "com.example.my_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbQgdVweVttTKNmax13fbUur6JqlLOszc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
